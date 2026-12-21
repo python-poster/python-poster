@@ -13,6 +13,12 @@ language and library, five on what changed from 3.0 to 3.15.
 | `scripts` | Generator, diagrams and checks |
 | `fonts` | IBM Plex Sans, Sans Condensed and Mono (SIL Open Font License) |
 
+> [!CAUTION]
+> All posters were generated with Claude AI and are being reviewed for accuracy
+> by slow, inefficient, and soon to be obsolete meatbags. If you find a
+> mistake, please [open an
+> issue](https://github.com/python-poster/python-poster/issues) so it can be fixed.
+
 ## Licence
 
 The posters (text, layout and diagrams) are dedicated to the public domain
