@@ -19,7 +19,7 @@ language and library, five on what changed from 3.0 to 3.15.
 > mistake, please [open an
 > issue](https://github.com/python-poster/python-poster/issues) so it can be fixed.
 
-## Licence
+## License
 
 The posters (text, layout and diagrams) are dedicated to the public domain
 under CC0 1.0 Universal; the statement is printed at the bottom of every
